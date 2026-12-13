@@ -1,494 +1,331 @@
-﻿<!DOCTYPE html>
-<html lang="id" data-theme="light">
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio M. Caesar Rayvha Ul Haque — AI Engineer & Software Developer">
-    <title>Caesar Rayvha — Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Instrument+Serif:ital@0;1&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M. Caesar Rayvha Ul Haque | Full-stack developer</title>
+  <meta name="description" content="Portfolio of M. Caesar Rayvha Ul Haque, an Informatics Engineering student at UIN Sunan Gunung Djati Bandung building full-stack web apps with TypeScript, React and AI.">
+  <meta name="theme-color" content="#2A1C14">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div class="scroll-progress" id="scrollProgress"></div>
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#hero" class="nav-logo">
-                <span class="logo-dot"></span>reyrayvha<span class="logo-accent">.</span>
-            </a>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            <div class="nav-actions">
-                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-                    <i class="fas fa-moon" id="themeIcon"></i>
-                </button>
-                <a href="#contact" class="btn-nav">Let's Talk</a>
-                <button class="hamburger" id="hamburger" aria-label="Menu">
-                    <span></span><span></span><span></span>
-                </button>
-            </div>
-        </div>
-    </nav>
-    <section id="hero" class="hero">
-        <div class="hero-bg-shapes">
-            <div class="shape shape-1"></div>
-            <div class="shape shape-2"></div>
-            <div class="shape shape-3"></div>
-        </div>
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-badge reveal-fade">
-                    <span class="badge-dot"></span>
-                    Available for opportunities
-                </div>
-                <h1 class="hero-title reveal-up">
-                    Crafting<br>
-                    <em class="hero-italic">intelligent</em><br>
-                    <span class="hero-name">experiences.</span>
-                </h1>
-                <p class="hero-desc reveal-up" data-delay="100">
-                    Mahasiswa Teknik Informatika yang passionate dalam membangun sistem cerdas dengan AI dan membuat
-                    produk digital yang berdampak.
-                </p>
-                <div class="hero-tags reveal-up" data-delay="200">
-                    <span class="htag"><i class="fas fa-robot"></i> AI Enthusiast</span>
-                    <span class="htag"><i class="fas fa-code"></i> Software Dev</span>
-                    <span class="htag"><i class="fas fa-brain"></i> ML Enthusiast</span>
-                </div>
-                <div class="hero-cta reveal-up" data-delay="300">
-                    <a href="#projects" class="btn-primary">Lihat Projects <i class="fas fa-arrow-right"></i></a>
-                    <a href="#about" class="btn-ghost">About Me</a>
-                </div>
-            </div>
-            <div class="hero-visual reveal-scale" data-delay="200">
-                <div class="visual-card main-card photo-card">
-                    <img src="img/foto_rey.jpg" alt="Caesar Rayvha" class="hero-photo">
-                    <div class="photo-overlay">
-                        <span class="photo-name">M. Caesar Rayvha Ul Haque</span>
-                        <span class="photo-role">AI Enthusiast & Software Developer</span>
-                    </div>
-                </div>
-                <div class="floating-badge badge-ai">
-                    <i class="fas fa-microchip"></i><span>AI Enthusiast</span>
-                </div>
-                <div class="floating-badge badge-dev">
-                    <i class="fas fa-dev"></i><span>Fullstack Developer</span>
-                </div>
-                <div class="floating-badge badge-code">
-                    <i class="fas fa-code"></i><span>Software Engineer</span>
-                </div>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="scroll-wheel"></div>
-            <span>Scroll to explore</span>
-        </div>
-    </section>
-    <section id="about" class="section about-section">
-        <div class="container">
-            <div class="section-label reveal-fade">
-                <span class="label-line"></span> About Me
-            </div>
-            <div class="about-grid">
-                <div class="about-text">
-                    <h2 class="section-title reveal-up">
-                        Membangun masa depan<br>dengan <em>kode dan kecerdasan.</em>
-                    </h2>
-                    <p class="about-desc reveal-up" data-delay="100">
-                        Halo! Saya <strong>Caesar</strong>, mahasiswa semester 4 Teknik Informatika yang sedang
-                        mendalami dunia <strong>AI Engineering</strong>. Saya percaya teknologi yang baik bukan hanya
-                        yang bekerja dengan benar, tapi juga yang memberikan pengalaman yang bermakna.
-                    </p>
-                    <p class="about-desc reveal-up" data-delay="150">
-                        Saat ini saya fokus mempelajari Large Language Models, RAG architecture, dan membangun aplikasi
-                        AI yang scalable. Di waktu luang, saya mengerjakan <strong>Absolute Cinema</strong> — aplikasi
-                        rekomendasi film berbasis AI.
-                    </p>
-                    <div class="about-stats reveal-up" data-delay="200">
-                        <div class="stat-item">
-                            <span class="stat-num">4+</span>
-                            <span class="stat-label">Projects</span>
-                        </div>
-                        <div class="stat-divider"></div>
-                        <div class="stat-item">
-                            <span class="stat-num">5+</span>
-                            <span class="stat-label">Languages</span>
-                        </div>
-                        <div class="stat-divider"></div>
-                        <div class="stat-item">
-                            <span class="stat-num">&#8734;</span>
-                            <span class="stat-label">Curiosity</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-cards-col">
-                    <div class="info-card reveal-left" data-delay="100">
-                        <div class="info-icon"><i class="fas fa-graduation-cap"></i></div>
-                        <div class="info-body">
-                            <h4>Pendidikan</h4>
-                            <p>S1 Teknik Informatika</p>
-                            <span class="info-meta">Semester 4 - Aktif</span>
-                        </div>
-                    </div>
-                    <div class="info-card reveal-left" data-delay="200">
-                        <div class="info-icon"><i class="fas fa-brain"></i></div>
-                        <div class="info-body">
-                            <h4>Fokus Utama</h4>
-                            <p>AI Engineering & LLMs</p>
-                            <span class="info-meta">Sedang dipelajari</span>
-                        </div>
-                    </div>
-                    <div class="info-card reveal-left" data-delay="300">
-                        <div class="info-icon"><i class="fas fa-building"></i></div>
-                        <div class="info-body">
-                            <h4>Karsa Digital</h4>
-                            <p>Co-founder & Developer</p>
-                            <span class="info-meta">Digital Agency - UMKM</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="skills" class="section skills-section">
-        <div class="container">
-            <div class="section-label reveal-fade">
-                <span class="label-line"></span> Skills & Stack
-            </div>
-            <h2 class="section-title centered reveal-up">Tools & <em>teknologi</em> yang aku gunakan</h2>
-            <div class="skills-grid">
-                <div class="skill-category reveal-up" data-delay="0">
-                    <div class="skill-cat-header">
-                        <i class="fas fa-robot cat-icon"></i>
-                        <h3>AI & Machine Learning</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag hot">Python</span>
-                        <span class="skill-tag hot">LLMs / GPT</span>
-                        <span class="skill-tag">RAG</span>
-                        <span class="skill-tag">LangChain</span>
-                        <span class="skill-tag">Prompt Engineering</span>
-                        <span class="skill-tag">NLP</span>
-                    </div>
-                </div>
-                <div class="skill-category reveal-up" data-delay="100">
-                    <div class="skill-cat-header">
-                        <i class="fas fa-code cat-icon"></i>
-                        <h3>Programming</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag hot">JavaScript</span>
-                        <span class="skill-tag hot">Python</span>
-                        <span class="skill-tag">Java</span>
-                        <span class="skill-tag">C++</span>
-                        <span class="skill-tag">SQL</span>
-                    </div>
-                </div>
-                <div class="skill-category reveal-up" data-delay="200">
-                    <div class="skill-cat-header">
-                        <i class="fas fa-globe cat-icon"></i>
-                        <h3>Web Development</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag hot">HTML & CSS</span>
-                        <span class="skill-tag hot">JavaScript</span>
-                        <span class="skill-tag">MySQL</span>
-                        <span class="skill-tag">REST API</span>
-                        <span class="skill-tag">Git & GitHub</span>
-                    </div>
-                </div>
-                <div class="skill-category reveal-up" data-delay="300">
-                    <div class="skill-cat-header">
-                        <i class="fas fa-cube cat-icon"></i>
-                        <h3>Other</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">OpenGL</span>
-                        <span class="skill-tag">3D Graphics</span>
-                        <span class="skill-tag">GLUT</span>
-                        <span class="skill-tag">Agile</span>
-                        <span class="skill-tag">UI/UX Design</span>
-                    </div>
-                </div>
-            </div>
-            <div class="ai-journey reveal-up" data-delay="100">
-                <h3 class="journey-title"><i class="fas fa-route"></i> AI Engineering Journey</h3>
-                <div class="timeline">
-                    <div class="tl-item done">
-                        <div class="tl-dot"><i class="fas fa-check"></i></div>
-                        <div class="tl-content">
-                            <span class="tl-phase">Phase 1</span>
-                            <h4>Python & Data Fundamentals</h4>
-                            <p>NumPy, Pandas, Data Manipulation</p>
-                        </div>
-                    </div>
-                    <div class="tl-item done">
-                        <div class="tl-dot"><i class="fas fa-check"></i></div>
-                        <div class="tl-content">
-                            <span class="tl-phase">Phase 2</span>
-                            <h4>Prompt Engineering & LLMs</h4>
-                            <p>GPT, Gemini, Prompt Techniques</p>
-                        </div>
-                    </div>
-                    <div class="tl-item active">
-                        <div class="tl-dot"><i class="fas fa-spinner fa-spin"></i></div>
-                        <div class="tl-content">
-                            <span class="tl-phase">Phase 3 - Now</span>
-                            <h4>RAG & LangChain</h4>
-                            <p>Retrieval Augmented Generation, Agents</p>
-                        </div>
-                    </div>
-                    <div class="tl-item upcoming">
-                        <div class="tl-dot"><i class="fas fa-lock"></i></div>
-                        <div class="tl-content">
-                            <span class="tl-phase">Phase 4</span>
-                            <h4>Fine-tuning & MLOps</h4>
-                            <p>Model Deployment, Production AI</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="projects" class="section projects-section">
-        <div class="container">
-            <div class="section-label reveal-fade">
-                <span class="label-line"></span> Projects
-            </div>
-            <h2 class="section-title centered reveal-up">Yang sudah aku <em>bangun.</em></h2>
-            <div class="featured-project reveal-up" data-delay="100">
-                <div class="fp-content">
-                    <div class="fp-label">&#11088; Featured Project</div>
-                    <h3 class="fp-title">Absolute Cinema</h3>
-                    <p class="fp-desc">
-                        Aplikasi rekomendasi film berbasis AI yang menganalisis preferensi genre, mood, dan histori
-                        penonton untuk memberikan rekomendasi personal yang akurat. Dibangun dengan engine AI yang
-                        memahami konteks sinematik.
-                    </p>
-                    <div class="fp-tags">
-                        <span class="fp-tag">Python</span>
-                        <span class="fp-tag">AI / ML</span>
-                        <span class="fp-tag">Recommendation Engine</span>
-                        <span class="fp-tag">NLP</span>
-                    </div>
-                    <div class="cinema-widget">
-                        <div class="widget-header">
-                            <i class="fas fa-film"></i>
-                            <span>Try the Recommendation Engine</span>
-                        </div>
-                        <div class="widget-body">
-                            <div class="widget-form">
-                                <div class="form-group-mini">
-                                    <label>Pilih Genre:</label>
-                                    <div class="genre-chips" id="genreChips">
-                                        <button class="genre-chip active" data-genre="Sci-Fi">&#128640; Sci-Fi</button>
-                                        <button class="genre-chip" data-genre="Thriller">&#127917; Thriller</button>
-                                        <button class="genre-chip" data-genre="Drama">&#10024; Drama</button>
-                                        <button class="genre-chip" data-genre="Action">&#9889; Action</button>
-                                        <button class="genre-chip" data-genre="Mystery">&#128269; Mystery</button>
-                                    </div>
-                                </div>
-                                <div class="form-group-mini">
-                                    <label>Mood sekarang:</label>
-                                    <div class="mood-chips" id="moodChips">
-                                        <button class="mood-chip active" data-mood="Mind-Bending">&#129327;
-                                            Mind-Bending</button>
-                                        <button class="mood-chip" data-mood="Feel-Good">&#128522; Feel-Good</button>
-                                        <button class="mood-chip" data-mood="Intense">&#128293; Intense</button>
-                                        <button class="mood-chip" data-mood="Relaxed">&#128524; Relaxed</button>
-                                    </div>
-                                </div>
-                                <button class="btn-recommend" id="getRecommendation">
-                                    <i class="fas fa-wand-magic-sparkles"></i> Get AI Recommendation
-                                </button>
-                            </div>
-                            <div class="widget-result" id="widgetResult">
-                                <div class="result-placeholder">
-                                    <i class="fas fa-robot"></i>
-                                    <p>Pilih genre dan mood, lalu klik tombol di atas!</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="fp-visual">
-                    <div class="fp-mockup">
-                        <div class="mockup-bar">
-                            <span class="m-dot red"></span>
-                            <span class="m-dot yellow"></span>
-                            <span class="m-dot green"></span>
-                            <span class="m-url">absolute-cinema.app</span>
-                        </div>
-                        <div class="mockup-screen">
-                            <div class="ms-header">
-                                <div class="ms-logo"><i class="fas fa-film"></i> Absolute Cinema</div>
-                            </div>
-                            <div class="ms-banner">
-                                <div class="ms-banner-text">
-                                    <span class="ms-badge">AI Pick</span>
-                                    <h4>Interstellar</h4>
-                                    <p>98% Match - Sci-Fi</p>
-                                    <button class="ms-btn">Watch Now</button>
-                                </div>
-                                <div class="ms-poster-gradient"></div>
-                            </div>
-                            <div class="ms-grid">
-                                <div class="ms-card">
-                                    <div class="ms-card-color c1"></div>
-                                    <p>Dune</p><span>&#11088; 9.3</span>
-                                </div>
-                                <div class="ms-card">
-                                    <div class="ms-card-color c2"></div>
-                                    <p>Arrival</p><span>&#11088; 9.1</span>
-                                </div>
-                                <div class="ms-card">
-                                    <div class="ms-card-color c3"></div>
-                                    <p>Ex Machina</p><span>&#11088; 8.9</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="projects-grid">
-                <div class="project-card reveal-up" data-delay="0">
-                    <div class="pc-icon"><i class="fas fa-store"></i></div>
-                    <div class="pc-body">
-                        <div class="pc-tags">
-                            <span class="pc-tag">Web Dev</span>
-                            <span class="pc-tag">Business</span>
-                        </div>
-                        <h3 class="pc-title">Karsa Digital Agency</h3>
-                        <p class="pc-desc">Co-founder dari digital agency yang memberdayakan UMKM skala kecil dan
-                            menengah dengan layanan web dan aplikasi custom.</p>
-                    </div>
-                    <div class="pc-stack">
-                        <span>JavaScript</span><span>Management</span><span>Web Dev</span>
-                    </div>
-                </div>
-                <div class="project-card reveal-up" data-delay="100">
-                    <div class="pc-icon"><i class="fas fa-cash-register"></i></div>
-                    <div class="pc-body">
-                        <div class="pc-tags">
-                            <span class="pc-tag">Web App</span>
-                            <span class="pc-tag">Database</span>
-                        </div>
-                        <h3 class="pc-title">Web-based POS System</h3>
-                        <p class="pc-desc">Aplikasi Point of Sale berbasis web dengan manajemen inventaris, logika
-                            transaksi real-time, dan integrasi database yang efisien.</p>
-                    </div>
-                    <div class="pc-stack">
-                        <span>JavaScript</span><span>MySQL</span><span>PHP</span>
-                    </div>
-                </div>
-                <div class="project-card reveal-up" data-delay="200">
-                    <div class="pc-icon"><i class="fas fa-cube"></i></div>
-                    <div class="pc-body">
-                        <div class="pc-tags">
-                            <span class="pc-tag">Graphics</span>
-                            <span class="pc-tag">3D</span>
-                        </div>
-                        <h3 class="pc-title">3D Graphics Engine</h3>
-                        <p class="pc-desc">Implementasi transformasi geometris 3D menggunakan OpenGL dan GLUT untuk
-                            pemodelan grafis dan simulasi visual interaktif.</p>
-                    </div>
-                    <div class="pc-stack">
-                        <span>C++</span><span>OpenGL</span><span>GLUT</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="contact" class="section contact-section">
-        <div class="container">
-            <div class="section-label reveal-fade">
-                <span class="label-line"></span> Contact
-            </div>
-            <div class="contact-grid">
-                <div class="contact-text">
-                    <h2 class="section-title reveal-up">Punya ide menarik?<br><em>Ayo diskusi!</em></h2>
-                    <p class="contact-desc reveal-up" data-delay="100">
-                        Saya terbuka untuk kolaborasi, project freelance, diskusi AI, atau sekadar ngobrol tentang
-                        teknologi. Jangan ragu untuk reach out!
-                    </p>
-                    <div class="contact-links reveal-up" data-delay="150">
-                        <a href="mailto:reyrayvha@gmail.com" class="contact-link">
-                            <i class="fas fa-envelope"></i>
-                            <span>reyrayvha@gmail.com</span>
-                        </a>
-                        <a href="https://github.com/reyrayvha" target="_blank" class="contact-link">
-                            <i class="fab fa-github"></i>
-                            <span>github.com/reyrayvha</span>
-                        </a>
-                        <a href="https://www.linkedin.com/in/m-caesar-rayvha-ul-haque-317269378/" target="_blank"
-                            class="contact-link">
-                            <i class="fab fa-linkedin"></i>
-                            <span>linkedin.com/in/m-caesar-rayvha-ul-haque</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="contact-form-wrap reveal-up" data-delay="200">
-                    <form class="contact-form" id="contactForm">
-                        <div class="form-row">
-                            <div class="form-field">
-                                <label for="name">Nama</label>
-                                <input type="text" id="name" name="name" placeholder="Nama kamu..." required>
-                            </div>
-                            <div class="form-field">
-                                <label for="email">Email</label>
-                                <input type="email" id="email" name="email" placeholder="email@kamu.com" required>
-                            </div>
-                        </div>
-                        <div class="form-field">
-                            <label for="subject">Topik</label>
-                            <input type="text" id="subject" name="subject"
-                                placeholder="Collaboration / Project / AI Discussion...">
-                        </div>
-                        <div class="form-field">
-                            <label for="message">Pesan</label>
-                            <textarea id="message" name="message" rows="4"
-                                placeholder="Ceritakan ide atau pertanyaanmu..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn-submit" id="submitBtn">
-                            <span class="btn-text">Kirim Pesan <i class="fas fa-paper-plane"></i></span>
-                            <span class="btn-loading hidden"><i class="fas fa-spinner fa-spin"></i> Mengirim...</span>
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-    <footer class="footer">
-        <div class="footer-container">
-            <div class="footer-brand">
-                <span class="footer-logo">reyrayvha<span>.</span></span>
-                <p>AI Engineer & Software Developer</p>
-            </div>
-            <div class="footer-nav">
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-            </div>
-            <div class="footer-copy">
-                <p>&#169; 2026 M. Caesar Rayvha Ul Haque. Crafted with &#9749; and curiosity.</p>
-            </div>
-        </div>
-    </footer>
-    <button class="back-to-top" id="backToTop" aria-label="Back to top">
-        <i class="fas fa-arrow-up"></i>
-    </button>
-    <script src="script.js"></script>
-</body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Main">
+      <a class="brand" href="#top" aria-label="M. Caesar Rayvha Ul Haque, back to top">Caesar</a>
+      <ul class="nav-list">
+        <li><a class="nav-about" href="#about">About</a></li>
+        <li><a class="nav-skills" href="#skills">Skills</a></li>
+        <li><a class="nav-courses" href="#courses">Courses</a></li>
+        <li><a class="nav-projects" href="#projects">Projects</a></li>
+      </ul>
+      <a class="nav-cta" href="#contact">Contact me</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-name">
+      <div class="wrap hero-grid">
+        <h1 class="hero-name" id="hero-name">M. Caesar Rayvha Ul&nbsp;Haque</h1>
+
+        <figure class="hero-photo">
+          <img src="assets/profile-cutout.webp?v=4" alt="Portrait of M. Caesar Rayvha Ul Haque in a white shirt and brown suspenders" width="850" height="1062" fetchpriority="high">
+        </figure>
+
+        <div class="hero-left">
+          <p class="hero-hello">Hi, I'm Caesar, a full-stack developer and AI enthusiast.</p>
+          <p class="hero-role">Building software that makes everyday life a little easier.</p>
+          <p class="hero-lede">
+            From the database to the last pixel, on the web and on mobile. Every project is a chance
+            to learn something new and ship something useful.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">See my projects</a>
+            <a class="btn btn-ghost" href="https://github.com/reyrayvha" target="_blank" rel="noopener">View GitHub</a>
+          </div>
+        </div>
+
+        <dl class="hero-right">
+          <div><dt>Studying</dt><dd>Informatics Engineering</dd></div>
+          <div><dt>Campus</dt><dd>UIN Sunan Gunung Djati Bandung</dd></div>
+          <div><dt>Works with</dt><dd>React, Next.js, Laravel and Rust</dd></div>
+          <div><dt>Exploring</dt><dd>How AI can make apps feel effortless</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section wrap about" id="about" aria-labelledby="about-title">
+      <h2 class="section-title" id="about-title">About me</h2>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p class="about-lead">
+            Every app starts as a small idea. I love the journey of turning it into something real
+            that people can use.
+          </p>
+          <p>
+            I'm an Informatics Engineering student at UIN Sunan Gunung Djati Bandung. I care about
+            the whole picture: a database that stays tidy, an API you can rely on, and an interface
+            that feels finished on every screen.
+          </p>
+          <p>
+            On the web I work with TypeScript, React and Next.js on the front end, and Laravel or Rust
+            on the back end, backed by PostgreSQL. I also build Android apps in Kotlin and Flutter.
+            Alongside that I'm studying artificial intelligence, with a focus on using language models
+            to make apps smarter, faster to build and easier to use. My goal is to become a software
+            engineer who builds reliable products with AI at their core, the kind that quietly make
+            someone's day easier.
+          </p>
+        </div>
+
+        <dl class="facts">
+          <div><dt>University</dt><dd>UIN Sunan Gunung Djati Bandung</dd></div>
+          <div><dt>Faculty</dt><dd>Science and Technology</dd></div>
+          <div><dt>Study program</dt><dd>Bachelor of Informatics Engineering</dd></div>
+          <div><dt>Student ID</dt><dd>1247050130</dd></div>
+          <div><dt>Focus</dt><dd>Full-stack web and mobile development, applied AI</dd></div>
+        </dl>
+      </div>
+
+    </section>
+
+    <!-- Skills -->
+    <section class="section wrap skills" id="skills" aria-labelledby="skills-title">
+      <div class="section-head">
+        <h2 class="section-title" id="skills-title">What I've built with</h2>
+        <p class="section-note">Every tool here comes from a real project in my repositories, from coursework to side projects.</p>
+      </div>
+
+      <div class="bento">
+        <article class="tile tile-front">
+          <h3>Front end</h3>
+          <p>Interfaces that feel finished on every screen.</p>
+          <ul class="chips"><li>React</li><li>Next.js</li><li>React Router</li><li>Vite</li><li>Tailwind CSS</li><li>GSAP</li><li>Zustand</li></ul>
+        </article>
+        <article class="tile tile-back">
+          <h3>Back end</h3>
+          <p>APIs, auth and data that hold up.</p>
+          <ul class="chips"><li>Laravel</li><li>Axum (Rust)</li><li>Tokio</li><li>SQLx</li><li>Supabase</li><li>REST APIs</li></ul>
+        </article>
+        <article class="tile tile-mobile">
+          <h3>Mobile</h3>
+          <p>Native Android and cross-platform apps.</p>
+          <ul class="chips"><li>Android (Kotlin)</li><li>Jetpack Compose</li><li>Room</li><li>Flutter</li></ul>
+        </article>
+        <article class="tile tile-lang">
+          <h3>Languages</h3>
+          <ul class="chips"><li>TypeScript</li><li>JavaScript</li><li>PHP</li><li>Rust</li><li>Kotlin</li><li>Dart</li><li>SQL</li><li>HTML &amp; CSS</li></ul>
+        </article>
+        <article class="tile tile-data">
+          <h3>Databases</h3>
+          <ul class="chips"><li>PostgreSQL</li><li>MariaDB</li><li>MongoDB</li></ul>
+        </article>
+        <article class="tile tile-tools">
+          <h3>Tools &amp; deployment</h3>
+          <ul class="chips"><li>Git &amp; GitHub</li><li>Docker</li><li>Nginx</li><li>Vercel</li><li>ESLint</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Courses -->
+    <section class="courses" id="courses" aria-labelledby="courses-title">
+      <div class="wrap">
+      <div class="section-head">
+        <h2 class="section-title" id="courses-title">Courses I'm taking</h2>
+        <p class="section-note"><strong>8 courses, 23 credits</strong> that shape how I think and build.</p>
+      </div>
+
+      <div class="table-scroll">
+        <table class="course-table">
+          <caption class="visually-hidden">Courses I'm currently taking, with course code, credits and lecturer</caption>
+          <thead>
+            <tr>
+              <th scope="col">Course</th>
+              <th scope="col">Code</th>
+              <th scope="col" class="num">Credits</th>
+              <th scope="col">Lecturer</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="is-current">
+              <th scope="row">Web Application Development <span class="badge">This portfolio</span></th>
+              <td data-label="Code">20100470501030</td>
+              <td data-label="Credits" class="num">3</td>
+              <td data-label="Lecturer">Muhammad Deden Firdaus ST, M.Kom.</td>
+            </tr>
+            <tr>
+              <th scope="row">Mobile Application Development</th>
+              <td data-label="Code">20100470501028</td>
+              <td data-label="Credits" class="num">3</td>
+              <td data-label="Lecturer">H. Aldy Rialdy Atmadja M.T.</td>
+            </tr>
+            <tr>
+              <th scope="row">Artificial Intelligence</th>
+              <td data-label="Code">20100470501033</td>
+              <td data-label="Credits" class="num">3</td>
+              <td data-label="Lecturer">Jumadi ST., M.Cs.</td>
+            </tr>
+            <tr>
+              <th scope="row">Database Management</th>
+              <td data-label="Code">20100470501024</td>
+              <td data-label="Credits" class="num">3</td>
+              <td data-label="Lecturer">Wildan Budiawan Zulfikar S.T., M.Kom.</td>
+            </tr>
+            <tr>
+              <th scope="row">Human-Computer Interaction</th>
+              <td data-label="Code">20100470501032</td>
+              <td data-label="Credits" class="num">3</td>
+              <td data-label="Lecturer">Dr. Cepy Slamet S.T., M.Kom.</td>
+            </tr>
+            <tr>
+              <th scope="row">Software Project Management</th>
+              <td data-label="Code">20100470501034</td>
+              <td data-label="Credits" class="num">3</td>
+              <td data-label="Lecturer">Agung Wahana S.E., M.T.</td>
+            </tr>
+            <tr>
+              <th scope="row">Computer Networks</th>
+              <td data-label="Code">20100470501026</td>
+              <td data-label="Credits" class="num">3</td>
+              <td data-label="Lecturer">Cecep Nurul Alam M.T.</td>
+            </tr>
+            <tr>
+              <th scope="row">Entrepreneurship and Business Ethics</th>
+              <td data-label="Code">20100470503006</td>
+              <td data-label="Credits" class="num">2</td>
+              <td data-label="Lecturer">Adam Faroqi ST., MT.</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th scope="row">Total</th>
+              <td></td>
+              <td class="num">23</td>
+              <td></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section wrap projects" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 class="section-title" id="projects-title">Web Application Development projects</h2>
+        <p class="section-note">Three assignments, three steps forward. Each app picks up where the last one left off.</p>
+      </div>
+
+      <ol class="track">
+        <li class="project" style="--app: #1D7A55;">
+          <div class="project-meta">
+            <span class="meeting">Meeting <b>6</b></span>
+            <span class="topic">Git, npm, TypeScript, Vite</span>
+          </div>
+          <article class="project-body" aria-labelledby="p-tugasku">
+            <a class="shot" href="https://tugas-kuliah-app-one.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="assets/projects/tugasku.png" alt="" width="1366" height="800" loading="lazy">
+            </a>
+            <div class="project-text">
+              <h3 id="p-tugasku">TugasKu</h3>
+              <p>
+                A coursework to-do app. Tasks sort themselves by deadline so anything overdue or due
+                today stays on top, with search, grouping, undo and a dark mode.
+              </p>
+              <ul class="stack" aria-label="Built with">
+                <li>TypeScript</li><li>Vite</li><li>localStorage</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-primary btn-sm" href="https://tugas-kuliah-app-one.vercel.app" target="_blank" rel="noopener">Open app<span class="visually-hidden"> TugasKu</span></a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/reyrayvha/tugas-kuliah-app" target="_blank" rel="noopener">Source code<span class="visually-hidden"> for TugasKu</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+
+        <li class="project" style="--app: #2A3170;">
+          <div class="project-meta">
+            <span class="meeting">Meeting <b>7</b></span>
+            <span class="topic">Component-based UI with React</span>
+          </div>
+          <article class="project-body" aria-labelledby="p-rakbaca">
+            <a class="shot" href="https://rak-baca-seven.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="assets/projects/rak-baca.png" alt="" width="1366" height="768" loading="lazy">
+            </a>
+            <div class="project-text">
+              <h3 id="p-rakbaca">Rak Baca</h3>
+              <p>
+                A personal bookshelf that tracks page progress, a yearly reading goal and ratings,
+                using real book covers from Open Library. Built from 18 React components sharing
+                state through props.
+              </p>
+              <ul class="stack" aria-label="Built with">
+                <li>React</li><li>TypeScript</li><li>Vite</li><li>Open Library</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-primary btn-sm" href="https://rak-baca-seven.vercel.app" target="_blank" rel="noopener">Open app<span class="visually-hidden"> Rak Baca</span></a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/reyrayvha/rak-baca" target="_blank" rel="noopener">Source code<span class="visually-hidden"> for Rak Baca</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+
+        <li class="project" style="--app: #1F4D3A;">
+          <div class="project-meta">
+            <span class="meeting">Meeting <b>8</b></span>
+            <span class="topic">Routing, state and data fetching</span>
+          </div>
+          <article class="project-body" aria-labelledby="p-racik">
+            <a class="shot" href="https://racik-resep.vercel.app" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="assets/projects/racik.png" alt="" width="1280" height="900" loading="lazy">
+            </a>
+            <div class="project-text">
+              <h3 id="p-racik">Racik</h3>
+              <p>
+                A digital recipe book with 50 recipes from an API. Search, filters and sorting live
+                in the URL so results can be shared, with favorites, cooking notes and proper
+                loading, empty and error states.
+              </p>
+              <ul class="stack" aria-label="Built with">
+                <li>React</li><li>React Router</li><li>TypeScript</li><li>DummyJSON API</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-primary btn-sm" href="https://racik-resep.vercel.app" target="_blank" rel="noopener">Open app<span class="visually-hidden"> Racik</span></a>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/reyrayvha/racik-resep" target="_blank" rel="noopener">Source code<span class="visually-hidden"> for Racik</span></a>
+              </div>
+            </div>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <h2 class="contact-title" id="contact-title">Got an idea? Let's build it together.</h2>
+        <p class="contact-copy">
+          Whether it's a project, an internship or a question about my work, my inbox is open and I'll get back to you.
+        </p>
+        <ul class="contact-links">
+          <li><a href="mailto:reyrayvha@gmail.com">Email <span class="handle">reyrayvha@gmail.com</span></a></li>
+          <li><a class="is-secondary" href="https://www.linkedin.com/in/m-caesar-rayvha-ul-haque-317269378/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a class="is-secondary" href="https://github.com/reyrayvha" target="_blank" rel="noopener">GitHub <span class="handle">@reyrayvha</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; 2026 M. Caesar Rayvha Ul Haque</p>
+      <p>Built with HTML and CSS for Web Application Development.</p>
+    </div>
+  </footer>
+</body>
 </html>
